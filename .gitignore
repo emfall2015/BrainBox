@@ -4,6 +4,9 @@ Front/dist/
 Front/build/
 Front/.env
 
+# Backend 
+Back/node_modules/
+
 # Environnement
 .env
 .env.*
@@ -30,6 +33,6 @@ Thumbs.db
 dist/
 build/
 
+# Modele Ollama
 /ollama/
 
-/Back/node_modules/
