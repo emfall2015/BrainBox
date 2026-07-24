@@ -1,0 +1,63 @@
+<div class="form-container">
+
+    <h1>Ajouter une connaissance</h1>
+
+    <form (ngSubmit)="ajouterConnaissance()" #knowledgeForm="ngForm">
+
+        <!-- TITRE -->
+        <div class="form-group">
+            <label for="titre">Titre</label>
+            <input type="text" id="titre" name="titre" [(ngModel)]="connaissance.titre" required>
+        </div>
+
+        <!-- CONTENU -->
+        <div class="form-group">
+            <label for="contenu">Contenu</label>
+            <textarea id="contenu" name="contenu" [(ngModel)]="connaissance.contenu" required>
+      </textarea>
+        </div>
+
+        <!-- CATEGORIE + DATE -->
+        <div class="row">
+
+            <div class="form-group">
+                <label for="categorie">Catégorie</label>
+                <input type="text" id="categorie" name="categorie" [(ngModel)]="connaissance.categorie" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dateCreation">Date de création</label>
+                <input type="date" id="dateCreation" name="dateCreation" [(ngModel)]="connaissance.dateCreation"
+                    required>
+            </div>
+
+        </div>
+
+        <!-- TAGS -->
+        <div class="form-group">
+            <label for="tags">Tags</label>
+            <input type="text" id="tags" name="tags" [(ngModel)]="tagsInput" placeholder="Angular, Node.js, MongoDB">
+
+            <small>Séparez les tags par une virgule.</small>
+        </div>
+
+        <!-- BOUTON -->
+        <button type="submit" [disabled]="knowledgeForm.invalid">
+            Ajouter la connaissance
+        </button>
+
+    </form>
+
+    <!-- NOTIFICATION -->
+    @if(notification().message) {
+    <div class="notification" [class.success]="notification().success" [class.error]="!notification().success">
+
+        <span class="material-icons">
+            {{ notification().success ? 'check_circle' : 'error' }}
+        </span>
+
+        {{ notification().message }}
+    </div>
+    }
+
+</div>

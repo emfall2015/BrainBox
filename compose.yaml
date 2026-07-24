@@ -1,0 +1,22 @@
+services:
+  brain-box:
+    build:
+      context: .
+      dockerfile: ./Back/Dockerfile
+    image: brain-box-api
+    container_name: brain-box-api
+    ports:
+      - "9002:3000"
+    volumes:
+      - ./Back:/app
+      - /app/node_modules
+    command: nodemon -L index.js
+
+  ollama:
+    image: ollama/ollama
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - C:/ollama/models:/root/.ollama
+    restart: unless-stopped

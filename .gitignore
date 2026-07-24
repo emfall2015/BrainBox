@@ -1,0 +1,33 @@
+# Frontend
+Front/node_modules/
+Front/dist/
+Front/build/
+Front/.env
+
+# Environnement
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Cache
+.cache/
+
+# Fichiers de build généraux
+dist/
+build/
+
+/Collamamodels

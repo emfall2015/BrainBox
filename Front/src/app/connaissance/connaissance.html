@@ -1,0 +1,82 @@
+<div class="page">
+
+  <h1>
+    Liste des connaissances <span class="badge">{{ getConnaissances()().length }}</span>
+  </h1>
+
+
+  <div class="table-container">
+
+    @if(getConnaissances()().length > 0) {
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Id</th>
+          <th>Titre</th>
+          <th>Contenu</th>
+          <th>Catégorie</th>
+          <th>Tags</th>
+          <th>Date Création</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+
+      <tbody>
+
+        @for (connaissance of getConnaissances()(); track connaissance._id) {
+
+        <tr>
+
+          <td>{{ connaissance._id }}</td>
+          <td>{{ connaissance.titre }}</td>
+          <td>{{ connaissance.contenu }}</td>
+          <td>{{ connaissance.categorie }}</td>
+          <td>{{ connaissance.tags.join(', ') }}</td>
+          <td>{{ connaissance.dateCreation | date:'dd/MM/yyyy' }}</td>
+
+          <td class="actions">
+
+            <button class="btn-edit">
+
+              Modifier
+
+            </button>
+
+
+            <button class="btn-delete" (click)="supprimer(connaissance._id)">
+
+              Supprimer
+
+            </button>
+
+          </td>
+
+        </tr>
+
+        }
+
+      </tbody>
+
+    </table>
+
+    }
+
+    @else {
+
+    <div class="empty-state">
+
+      <span class="material-icons">
+        check_circle
+      </span>
+
+      <h3>Aucune connaissance</h3>
+
+    </div>
+
+    }
+
+  </div>
+</div>
