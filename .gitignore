@@ -30,4 +30,6 @@ Thumbs.db
 dist/
 build/
 
-/Collamamodels
+/ollama/
+
+/Back/node_modules

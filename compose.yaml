@@ -18,5 +18,22 @@ services:
     ports:
       - "11434:11434"
     volumes:
-      - C:/ollama/models:/root/.ollama
+      - ./ollama/models:/root/.ollama # Bind mout, On télécharge une fois le modéle
     restart: unless-stopped
+
+  angular-app:
+    build:
+      context: .
+      dockerfile: ./Front/Dockerfile
+    container_name: angular-app
+    ports:
+      - "8081:8081"
+    # Montage du code source local dans le conteneur
+    volumes:
+      - ./Front:/app
+      - /app/node_modules # conflits du dossier node_modules
+    restart: unless-stopped
+
+
+
+    
