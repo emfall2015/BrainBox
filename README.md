@@ -142,18 +142,18 @@ http://localhost:9002/knowledge
 
 # Roadmap
 
-Ajout de connaissances via le chat
+- Ajout de connaissances via le chat
 
-Gestion du contexte et de l'historique des conversations
+- Gestion du contexte et de l'historique des conversations
 
-Import et analyse de documents
+- Import et analyse de documents
 
-Recherche sémantique avec embeddings
+- Recherche sémantique avec embeddings
 
-Citation des sources utilisées par l'IA
+- Citation des sources utilisées par l'IA
 
-Amélioration de l'expérience utilisateur Angular
+- Amélioration de l'expérience utilisateur Angular
 
-Gestion des utilisateurs et authentification
+- Gestion des utilisateurs et authentification
 
-Évaluation et optimisation des réponses IA
+- Évaluation et optimisation des réponses IA
