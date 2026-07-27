@@ -59,7 +59,6 @@ router.get("/:id", (req, res) => {
 router.post("/", (req, res) => {
 
     connaissanceModele.create(req.body, (err, result) => {
-
         if (err) {
             return res.status(500).json({
                 success: false,
@@ -146,7 +145,7 @@ router.post("/assistant", async (req, res) => {
 
     const result = await connaissanceModele.chercherTags(tags);
     const contexte = ollamaModele.construireContexte(result);
-    // Prompt pour obliger à IA de répondre dans notre 
+    // Prompt pour obliger à IA de répondre dans notre contexte
     const prompt = `Tu es un assistant technique.
     Réponds uniquement avec les informations suivantes.
     ${contexte}

@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "6a60ab70532c1722729e1c5a"
+  },
+  "titre": "Introduction à MongoDB",
+  "contenu": "MongoDB est une base de données NoSQL orientée documents.",
+  "categorie": "Base de données",
+  "tags": [
+    "MongoDB",
+    "NoSQL",
+    "BSON",
+    "Node.js"
+  ],
+  "dateCreation": {
+    "$date": "2026-07-22T10:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a60d68f532c1722729e1c5e"
+  },
+  "titre": "Introduction à Nodemon",
+  "contenu": "Nodemon est un outil Node.js qui redémarre automatiquement une application lorsque des fichiers sont modifiés. Il est principalement utilisé pendant le développement pour éviter de relancer manuellement le serveur.",
+  "categorie": "Node.js",
+  "tags": [
+    "Nodemon",
+    "Node.js",
+    "npm",
+    "Développement web",
+    "Backend"
+  ],
+  "dateCreation": {
+    "$date": "2026-07-22T10:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a61bc03cb3e7f8e155da7ac"
+  },
+  "titre": "Introduction à SQL",
+  "contenu": "SQL signifie en anglais:structured query language c'est à dire langage de requête structuré. c'est un langage permettant de stocker et de traiter les informations dans une base de données.",
+  "categorie": "Base de données",
+  "tags": [
+    "table",
+    "SQL",
+    "base de données",
+    "jointures",
+    "migration"
+  ],
+  "dateCreation": {
+    "$date": "2026-07-23T07:00:19.658Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a631a03aaee556880a24883"
+  },
+  "titre": "Ollama et les modèles locaux",
+  "contenu": "Ollama permet d'exécuter localement des modèles de langage comme Qwen, Llama ou Mistral afin de créer des assistants IA privés.",
+  "categorie": "Intelligence Artificielle",
+  "tags": [
+    "ollama",
+    "IA",
+    "Qwen",
+    "LLM"
+  ],
+  "dateCreation": {
+    "$date": "2026-07-24T07:53:39.861Z"
+  }
+}]
