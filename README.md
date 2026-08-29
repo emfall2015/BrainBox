@@ -65,7 +65,7 @@ Le tableau suivant présente une synthèse des modèles évalués selon leur usa
 Après avoir testé ces différents modèles, notre choix s'est porté sur **qwen2.5:7b** pour les raisons suivantes :
 
 - Très naturel en français ;
-- Excellente compréhension des questions;
+- Excellente compréhension des questions ;
 - Temps de réponse rapide sur une machine disposant d'environ 16 Go de RAM, correspondant à notre environnement de développement.
 
 ---
@@ -140,9 +140,37 @@ http://localhost:9002/knowledge
 
 ---
 
+# Aperçu de l'application
+
+Voici quelques captures d'écran de l'application.
+
+## Page d'accueil
+
+![accueil](./screenshots/accueil.png)
+
+## Liste des connaissances
+
+![all_connaissance](./screenshots/all_connaissance.png)
+
+## Enregistrement d'une nouvelle connaissance via le formulaire
+
+![add_connaissance](./screenshots/add_connaissance.png)
+
+## Enregistrement d'une nouvelle connaissance via le chat
+
+![add_connaissance_chat](./screenshots/add_connaissance_chat.png)
+
+---
+
 # Roadmap
 
 - Ajout de connaissances via le chat
+
+- Ajout d'une authentification 
+
+- Ajout de plusieurs utilisateurs 
+
+- Ajout d'autres modèles 
 
 - Gestion du contexte et de l'historique des conversations
 

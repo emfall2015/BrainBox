@@ -40,10 +40,6 @@ USER nginx
 # Expose l'app sur le port 8081
 EXPOSE 8081
 
-# Forcer Angular à vérifier les fichiers toutes les 2 secondes. "--poll", "2000"
-# Rend Angular accessible depuis l'exterieur du conteneur   "--host", "0.0.0.0"
-
-#CMD ["npm", "start", "--", "--host", "0.0.0.0", "--poll", "2000"]
 
 # Affiche l'URL puis démarre nginx avec une config custom
 ENTRYPOINT ["/bin/sh", "-c", "echo 'Application angular démarrée sur http://localhost:8081/' && exec nginx -c /etc/nginx/nginx.conf -g 'daemon off;'"]

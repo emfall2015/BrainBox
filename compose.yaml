@@ -24,7 +24,7 @@ services:
   angular-app:
     build:
       context: .
-      dockerfile: ./Front/Dockerfile
+      dockerfile: ./Front/Dockerfile.dev
     container_name: angular-app
     ports:
       - "8081:8081"
