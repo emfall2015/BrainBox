@@ -156,9 +156,9 @@ Voici quelques captures d'écran de l'application.
 
 ![add_connaissance](./screenshots/add_connaissance.png)
 
-## Enregistrement d'une nouvelle connaissance via le chat
+## Poser une question 
 
-![add_connaissance_chat](./screenshots/add_connaissance_chat.png)
+![poser_question](./screenshots/poser_question.png)
 
 ---
 
