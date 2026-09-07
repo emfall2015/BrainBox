@@ -15,7 +15,7 @@ export class Connaissance {
   constructor(private connaissanceService: ConnaissanceService) { };
 
   connaissances = signal<any | null>(null);
-  // Liste de toutes les connaissances 
+  // Liste de toutes les connaissances
   getConnaissances() {
 
 

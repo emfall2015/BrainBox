@@ -98,7 +98,8 @@ async function chercherTags(tags) {
         .collection("connaissance")
         .find({
             tags: {
-                $in: tags.map(tag => new RegExp(`^${tag}$`, "i"))
+                $in: tags.map(tag => new RegExp(`^${tag}$`, "i")) // "i" : insensible à la casse
+                // ^ et $ correspondance exacte
             }
         })
         .toArray();

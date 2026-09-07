@@ -48,7 +48,7 @@
 
     padding: 25px 35px;
 
-    background: #667eea;
+    background: #E7B3FF;
 
     color: white;
 }
@@ -62,7 +62,7 @@
 
     background: white;
 
-    color: #667eea;
+    color: #E7B3FF;
 
     display: flex;
     justify-content: center;
@@ -136,7 +136,7 @@
 
 .user .bubble {
 
-    background: #667eea;
+    background: #E7B3FF;
 
     color: white;
 
@@ -190,7 +190,7 @@
 
 .chat-box input:focus {
 
-    border-color: #667eea;
+    border-color: #E7B3FF;
 
     box-shadow: 0 0 8px rgba(102, 126, 234, .25);
 }
@@ -203,7 +203,7 @@
     border: none;
     border-radius: 12px;
 
-    background: #667eea;
+    background: #E7B3FF;
     color: white;
 
     font-size: 16px;

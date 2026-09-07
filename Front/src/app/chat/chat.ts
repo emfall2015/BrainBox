@@ -20,7 +20,7 @@ export class Chat {
   }
 
   envoyer() {
-    // Supprime les espace et arrete l'éxecution si la question est vide
+    // Supprime les espaces et arrete l'éxecution si la question est vide
     if (!this.question.trim()) {
       return;
     }

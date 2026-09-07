@@ -128,7 +128,7 @@ function extractKeywords(question) {
 
     const words = question
         .toLowerCase()
-        .replace(/[^\w\s]/gi, "")
+        .replace(/[^\w\s]/gi, "") // enléve espace caractéres spéciaux . ?
         .split(" ");
 
 

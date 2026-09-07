@@ -8,7 +8,7 @@ export class AssistanceService {
 
     private url = "http://localhost:9002/knowledge/assistant";
 
-    constructor(private http: HttpClient, private router: Router) { }; // Injecter dans un constructeur
+    constructor(private http: HttpClient, private router: Router) { };  // Injecter dans un constructeur
     messages = signal([
         {
             auteur: 'bot',
@@ -20,7 +20,6 @@ export class AssistanceService {
 
 
 assistance(question: string) {
-
 
   // Ajouter la question utilisateur
   this.messages.update(messages => [
